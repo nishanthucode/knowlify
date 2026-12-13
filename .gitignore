@@ -4,4 +4,4 @@ dist/
 .env
 .env.*
 !.env.example
-./config.ts
+config.ts
