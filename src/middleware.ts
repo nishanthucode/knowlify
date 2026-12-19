@@ -1,4 +1,4 @@
-import jwtfrom "jsonwebtok en"
+import jwt from "jsonwebtoken"
 import {JWT_SECRATE} from "./config.js"
 export function userMiddleware(req:Request, res:Response, next:  Function){
      const header = req.body["autherization"];
